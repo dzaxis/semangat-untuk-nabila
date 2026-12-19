@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Nabila — Cepat Sembuh 💌</title>
+<meta name="description" content="Website ucapan cepat sembuh yang romantis untuk Nabila Salsa Oktrino, dibuat dengan penuh cinta.">
+<meta property="og:title" content="Untuk Nabila Salsa Oktrino 💌 Cepat Sembuh!">
+<meta property="og:description" content="Ada surat kecil untukmu di sini. Buka amplopnya ya, sayang.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>#envelopeOverlay{display:none!important}#kontenUtama{display:block!important}#btnMusik{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- ====== KELOPAK BUNGA JATUH ====== -->
+<canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+<!-- ====== AMPLOP PEMBUKA ====== -->
+<div id="envelopeOverlay" role="dialog" aria-label="Amplop surat untuk Nabila Salsa Oktrino">
+  <div class="envelope-card">
+    <p class="env-kecil">Ada surat untukmu</p>
+    <h1 class="env-nama">Nabila Salsa Oktrino</h1>
+    <div class="wax-seal" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="#FFF5F7"><path d="M12 21s-7.5-4.9-10-9.3C.5 8 2.4 4.5 5.7 4.5c2 0 3.4 1.1 4.3 2.4.9-1.3 2.3-2.4 4.3-2.4 3.3 0 5.2 3.5 3.7 7.2C19.5 16.1 12 21 12 21z"/></svg>
+    </div>
+    <p class="env-isi">Klik tombol di bawah untuk membuka kartu<br>yang kubuat khusus untukmu hari ini.</p>
+    <button id="btnBukaSurat" class="btn btn-rose" type="button">Buka Surat Ini 💌</button>
+    <p class="env-tanggal tanggal-otomatis">Hari ini</p>
+  </div>
+</div>
+
+<!-- ====== MUSIK (dibuat langsung oleh JavaScript, tanpa file lagu) ====== -->
+<button id="btnMusik" class="music-btn" type="button" aria-label="Putar musik" title="Musik romantis">
+  <span class="music-ico">🔇</span>
+</button>
+
+<main id="kontenUtama" hidden>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero">
+    <p class="hero-tanggal tanggal-otomatis">Hari ini</p>
+    <h2 class="hero-script">Untukmu, Nabila</h2>
+    <h1 class="hero-judul">Cepat Sembuh, Sayangku</h1>
+    <div class="divider-heart" aria-hidden="true"><span></span>♥<span></span></div>
+    <p class="hero-sub">Ada seseorang yang setiap malamnya hanya punya satu doa: melihatmu tersenyum sehat lagi. Orang itu adalah aku — dan halaman kecil ini kubuat khusus untukmu.</p>
+    <div class="hero-aksi">
+      <a href="#surat" class="btn btn-rose">Baca Suratku</a>
+      <button id="btnPelukHero" class="btn btn-outline" type="button">Kirim Peluk Virtual 🤗</button>
+    </div>
+    <p class="hero-peluk-count"><span id="jumlahPeluk">0</span> peluk hangat sudah terkirim untukmu hari ini</p>
+  </header>
+
+  <!-- ====== KENANGAN MANIS (ilustrasi SVG langsung di halaman) ====== -->
+  <section class="polaroid-section" aria-label="Kenangan manis">
+    <figure class="polaroid p1">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Ilustrasi buket bunga">
+        <rect width="200" height="200" fill="#FFE9EE"/>
+        <path d="M100 108 L72 186 h56 Z" fill="#C9184A"/>
+        <path d="M72 186 h56 l-6-14 H78 Z" fill="#A4133C"/>
+        <circle cx="74" cy="86" r="22" fill="#FF8FA3"/><circle cx="74" cy="86" r="10" fill="#FFD6DE"/>
+        <circle cx="104" cy="66" r="26" fill="#C9184A"/><circle cx="104" cy="66" r="12" fill="#FF8FA3"/>
+        <circle cx="132" cy="88" r="21" fill="#FF8FA3"/><circle cx="132" cy="88" r="9" fill="#FFD6DE"/>
+        <path d="M62 92 q-14 22 -10 40 M140 94 q14 20 10 38" stroke="#5A7D4F" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <figcaption>rindu senyummu</figcaption>
+    </figure>
+    <figure class="polaroid p2">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Ilustrasi pelukan hangat">
+        <rect width="200" height="200" fill="#FFE9EE"/>
+        <path d="M100 150 C60 118 40 96 48 70c6-20 32-22 44-6 4 5 8 5 16 0 12-16 38-14 44 6 8 26-12 48-52 80z" fill="#C9184A"/>
+        <path d="M100 132 C76 110 64 94 69 78c4-12 19-13 26-4 3 4 7 4 10 0 7-9 22-8 26 4 5 16-7 32-31 54z" fill="#FF8FA3"/>
+        <text x="100" y="122" text-anchor="middle" font-size="26" fill="#FFF5F7">♥</text>
+      </svg>
+      <figcaption>peluk jauh untukmu</figcaption>
+    </figure>
+    <figure class="polaroid p3">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Ilustrasi secangkir teh hangat">
+        <rect width="200" height="200" fill="#FFE9EE"/>
+        <path d="M58 86 h84 v40 a34 34 0 0 1 -34 34 h-16 a34 34 0 0 1 -34 -34 Z" fill="#FFFDFB" stroke="#C9184A" stroke-width="5"/>
+        <path d="M142 96 q26 6 18 28 q-6 16 -26 14" fill="none" stroke="#C9184A" stroke-width="6"/>
+        <ellipse cx="100" cy="86" rx="42" ry="9" fill="#D98E5F"/>
+        <path d="M84 64 q6-10 0-20 M104 66 q6-10 0-22 M124 64 q6-10 0-20" stroke="#FF8FA3" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="100" cy="170" rx="58" ry="9" fill="#FFD6DE"/>
+        <text x="100" y="132" text-anchor="middle" font-size="22" fill="#C9184A">♥</text>
+      </svg>
+      <figcaption>semoga cepat pulih</figcaption>
+    </figure>
+  </section>
+
+  <!-- ====== SURAT ====== -->
+  <section id="surat" class="surat-section">
+    <div class="letter">
+      <p class="letter-kepada">Sayangku Nabila Salsa Oktrino,</p>
+      <p class="letter-isi"><span class="dropcap">K</span>etika tahu kamu sakit, rasanya hatiku ikut tidak enak. Aku ingin sekali ada di sampingmu sekarang — membawakan semangkuk sup hangat, memegang tanganmu, dan memastikan kamu baik-baik saja.</p>
+      <p class="letter-isi">Kamu itu orang yang paling kubanggakan. Bahkan saat sakit pun, kamu tetap kuat dan tersenyum. Tapi ingat ya, sayang — tidak apa-apa untuk beristirahat. Tidak apa-apa untuk manja kepadaku. Aku di sini, selalu.</p>
+      <p class="letter-isi">Jadi pesan cintaku yang paling penting sekarang: istirahat yang cukup, makan yang teratur, minum air yang banyak, dan jangan lupa tersenyum. Karena tawamu adalah obat paling mujarab untukku juga.</p>
+      <p class="letter-isi">Semoga Allah lekas mengangkat sakitmu, mengembalikan sehatmu, dan menggantinya dengan kebahagiaan yang jauh lebih besar. Aku menunggumu pulih — dengan sabar, dengan doa, dan dengan cinta yang tidak pernah berkurang.</p>
+      <p class="letter-tutup">Dengan segenap hati,</p>
+      <p class="letter-dari">Seseorang yang selalu menyayangimu <span class="letter-heart">♥</span></p>
+    </div>
+  </section>
+
+  <!-- ====== ALASAN INTERAKTIF ====== -->
+  <section class="alasan-section">
+    <h2 class="section-title">Kenapa kamu harus cepat sembuh?</h2>
+    <p class="section-sub">Klik tombolnya, ada banyak alasan yang sudah kusimpan untukmu.</p>
+    <div class="alasan-card" id="kartuAlasan">
+      <p id="teksAlasan" class="alasan-teks">Karena senyummu adalah hal pertama yang ingin kulihat setiap pagi.</p>
+      <p class="alasan-nomor">Sudah kubuka <span id="nomorAlasan">1</span> alasan untukmu</p>
+    </div>
+    <button id="btnAlasan" class="btn btn-rose" type="button">Berikan Aku Alasan Lainnya ♥</button>
+  </section>
+
+  <!-- ====== DOA ====== -->
+  <section class="doa-section">
+    <h2 class="section-title">Doa-doaku untukmu</h2>
+    <p class="section-sub">Setiap hari namamu kusebut dalam doaku, Nabila.</p>
+    <div class="doa-grid">
+      <article class="doa-card">
+        <h3>Doa Kesembuhan</h3>
+        <p>“Ya Allah, sembuhkanlah Nabila dengan kesembuhan yang sempurna, kesembuhan yang tidak meninggalkan penyakit sesudahnya.”</p>
+        <span class="doa-amin">Aamiin ♥</span>
+      </article>
+      <article class="doa-card">
+        <h3>Untuk Tubuhmu</h3>
+        <p>“Semoga setiap sel di tubuhmu kembali kuat, setiap lelahmu hilang, dan energi baik mengalir kembali padamu.”</p>
+        <span class="doa-amin">Aamiin ♥</span>
+      </article>
+      <article class="doa-card">
+        <h3>Untuk Hatimu</h3>
+        <p>“Semoga hatimu selalu tenang, dipenuhi rasa dicintai, dan jauh dari segala gelisah.”</p>
+        <span class="doa-amin">Aamiin ♥</span>
+      </article>
+      <article class="doa-card">
+        <h3>Untuk Harimu</h3>
+        <p>“Semoga esok pagimu lebih cerah, nafsu makanmu kembali, dan tawamu kembali mengisi ruangan.”</p>
+        <span class="doa-amin">Aamiin ♥</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====== JANJI ====== -->
+  <section class="janji-section">
+    <h2 class="section-title">Janji setelah kamu sembuh</h2>
+    <p class="section-sub">Centang mana saja yang paling ingin kamu lakukan bersamaku nanti.</p>
+    <ul class="janji-list" id="daftarJanji">
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Mengajakmu makan makanan favoritmu</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Jalan-jalan sore sambil bergandeng tangan</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Membelikanmu bunga dan cokelat</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Menonton film kesukaanmu sampai habis</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Memelukmu erat dan tidak melepasnya lama-lama</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Membuatkanmu sup hangat buatan sendiri</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Berfoto bersama di tempat paling cantik</span></label></li>
+      <li><label class="janji-item"><input type="checkbox"><span class="janji-box" aria-hidden="true">♥</span><span class="janji-teks">Bercerita sepanjang malam seperti dulu</span></label></li>
+    </ul>
+    <p id="janjiPesan" class="janji-pesan" aria-live="polite"></p>
+  </section>
+
+  <!-- ====== BUKU TAMU ====== -->
+  <section id="bukutamu" class="buku-section">
+    <h2 class="section-title">Buku Tamu &amp; Doa</h2>
+    <p class="section-sub">Tinggalkan doa untuk Nabila di sini. (Di GitHub Pages, doa tersimpan aman di browser pengunjung.)</p>
+
+    <form id="formBukuTamu" class="buku-form">
+      <label>Namamu
+        <input type="text" id="inputNama" required maxlength="40" placeholder="Contoh: Teman Nabila" autocomplete="name">
+      </label>
+      <label>Doa untuk Nabila
+        <textarea id="inputPesan" required maxlength="300" rows="3" placeholder="Tulis doa yang tulus untuk kesembuhannya..."></textarea>
+      </label>
+      <button type="submit" class="btn btn-rose">Kirim Doa ♥</button>
+      <p id="bukuInfo" class="buku-info" aria-live="polite"></p>
+    </form>
+
+    <div id="daftarPesan" class="pesan-list">
+      <noscript>
+        <article class="pesan-card"><p class="pesan-teks">“Semoga Nabila segera sehat dan bisa tersenyum lagi.”</p><p class="pesan-meta">— Hamba Allah</p></article>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- ====== PENUTUP ====== -->
+  <footer class="penutup">
+    <div class="divider-heart" aria-hidden="true"><span></span>♥<span></span></div>
+    <h2 class="penutup-script">Get Well Soon, My Love</h2>
+    <p class="penutup-teks">Cepat pulih ya, Nabila. Aku menunggu hari di mana kamu sehat lagi,<br>tersenyum lagi, dan kita bisa melanjutkan semua cerita kita.</p>
+    <p class="penutup-dari">— Seseorang yang selalu menyayangimu —</p>
+    <button id="btnUlangi" class="btn btn-outline" type="button">Putar Lagu Romantis Lagi 🎵</button>
+    <p class="footer-kecil">Dibuat dengan ♥ khusus untuk Nabila Salsa Oktrino · <span class="tanggal-otomatis">Hari ini</span></p>
+  </footer>
+
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
